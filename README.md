@@ -47,7 +47,7 @@ Workflow automation tools connect separate applications and eliminate repetitive
 
 ## How Info Science Supports Business Automation
 
-[Info Science Labs](https://infoscience.co) develops AI-powered products, SaaS platforms, and custom software solutions designed to automate core business operations—spanning voice automation, email outreach, and deliverability infrastructure.
+[Enterprise Automation: AI Agents & Workflows ](https://infoscience.co) develops AI-powered products, SaaS platforms, and custom software solutions designed to automate core business operations—spanning voice automation, email outreach, and deliverability infrastructure.
 
 Key products in the ecosystem include:
 * **CallXcel:** AI-driven voice automation for customer support, lead qualification, and appointment booking.
@@ -55,7 +55,7 @@ Key products in the ecosystem include:
 * **WarmupIP:** Automated email warm-up and sender reputation management.
 * **SMTPGrid:** High-reliability SMTP routing and email infrastructure.
 
-Beyond standalone SaaS products, [Info Science](https://infoscience.co) provides end-to-end software development and AI integration services, including custom SaaS engineering, workflow automation, and enterprise software solutions.
+Beyond standalone SaaS products, [software development company](https://infoscience.co) provides end-to-end software development and AI integration services, including custom SaaS engineering, workflow automation, and enterprise software solutions.
 
 ---
 
